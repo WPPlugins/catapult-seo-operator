@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Catapult SEO Operator
- * Description: Automatic on-site SEO and blog operator for schema, metadata, page improvements, internal links, research, and scheduled publishing.
- * Version:     0.3.15
+ * Description: Catapult handles your SEO for you and directly keeps track of your competitors to create blog posts built to compete in search.
+ * Version:     0.3.16
  * Author:      Catapult Creative
  * Author URI:  https://launchcatapult.com/
  * License:     GPLv2 or later
@@ -14,7 +14,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'CC_SEO_OPERATOR_VER', '0.3.15' );
+define( 'CC_SEO_OPERATOR_VER', '0.3.16' );
 define( 'CC_SEO_OPERATOR_SLUG', 'catapult-seo-operator' );
 define( 'CC_SEO_OPERATOR_URL', plugin_dir_url( __FILE__ ) );
 define( 'CC_SEO_OPERATOR_PATH', plugin_dir_path( __FILE__ ) );
