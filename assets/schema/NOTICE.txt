@@ -1,0 +1,10 @@
+Schema.org vocabulary data
+
+Source: https://schema.org/version/latest/schemaorg-current-https.jsonld
+Upstream project: https://github.com/schemaorg/schemaorg
+License: Apache License 2.0; see LICENSE-APACHE-2.0.txt in this directory.
+
+Catapult Creative transformed the upstream vocabulary into the compact
+schemaorg-compact.json lookup on March 18, 2026. The lookup contains class
+relationships and property definitions used by the plugin's schema tools.
+The original upstream vocabulary is available at the source URL above.

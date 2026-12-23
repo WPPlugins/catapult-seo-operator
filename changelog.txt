@@ -1,0 +1,93 @@
+=== Catapult SEO Operator Changelog ===
+
+= 0.3.14 =
+
+- Enqueued the shared AI mode initializer through WordPress.
+- Restricted site-wide REST collections to administrators while retaining per-post editor permissions.
+- Validated and safely re-encoded current and legacy JSON-LD during public rendering.
+
+= 0.3.13 =
+
+- Corrected OpenAI key storage and external-service disclosures for WordPress.org submission.
+- Added complete license metadata and refreshed the site terms acknowledgment.
+- Restricted schema saves to inert JSON-LD and prevented text edits from inserting executable code.
+
+= 0.3.12 =
+
+- Replaced first-paint logged-out account messages with a neutral "Getting your status..." spinner across Payment & Credits, Login & Settings, Blog Writer, competitor setup, and Auto mode.
+- Kept locally verified Cloud sessions visibly connected when a transient balance request fails.
+- Removed development-only API overrides, diagnostic controls, and immediate-publish test routes from the public plugin package.
+
+= 0.3.11 =
+
+- Added an editable six-site competitor list and a free one-time Catapult Cloud discovery wizard with an explanation of how focused competitor selection improves Blog Writer research.
+- Scoped selected competitor data to Blog Writer's competitor-research stage and added a WordPress admin warning when Blog Writer is enabled without a selected competitor.
+- Improved Cloud account and credit readiness displays, checkout balance refreshes, responsive setup controls, and server-rendered AI mode state.
+
+= 0.3.10 =
+
+- Rendered safe Markdown citations in expert-question and topic descriptions as clickable links.
+- Removed `utm_source=openai` from AI-returned links at both the Cloud validation and WordPress ingestion boundaries, including article HTML and structured source URLs.
+- Made expert-answer, revision, and image-selection modals close immediately after submission while their normal backend actions continue.
+
+= 0.3.9 =
+
+- Restored plain-language descriptions for every Blog Writer quality-pipeline option in both the setup wizard and inline settings.
+- Moved Blog Writer help text into a viewport-aware floating tooltip so modal scrolling and edges cannot clip it.
+- Kept the setup wizard responsive when it is opened before the initial Blog Writer state request finishes.
+
+= 0.3.8 =
+
+- Restored the complete Blog Writer setup wizard while keeping the inline settings editor; wizard values now update the same saved settings.
+- Automatic modes start immediately when selected, while the wizard stays open until `Enable Blog Writer` closes it in one click.
+- Replaced generic Cloud and WordPress `Not found` failures with operation-specific HTTP errors and added a backend notice for worker-level failures.
+
+= 0.3.7 =
+
+- Restored the shared first-run Auto Mode card with an explicit `Set this up for me` action; it collapses to the compact worker-status bar after setup.
+
+= 0.3.6 =
+
+- Rebuilt Blog Writer around a compact active-mode summary, inline autosaving settings, truthful worker activity, persistent topic approval, and automatic topic consumption.
+- Added attention-first project cards with stage progress, draft approval/revision/trash actions, and a separate published-post list.
+- Expanded backend notifications to every human-blocking state and stopped reporting successful automation when topic or project startup fails.
+
+= 0.3.5 =
+
+- Reordered Blog Writer with the publishing queue first, topic opportunities second, and Create on demand last.
+- Made Expert Auto and Full Auto start their applicable topic and generation orchestration as soon as the mode is selected.
+- Added a debug-only full-pipeline action that generates and immediately publishes a complete blog post.
+
+= 0.3.4 =
+
+- Added stage-aware retry controls for Blog Writer projects that need attention.
+- Added WordPress admin notices for failed Blog Writer projects and projected 30-day credit shortfalls in automatic modes.
+
+= 0.3.3 =
+
+- Simplified automatic scheduling controls by removing the redundant minimum-spacing field, renaming review lead time to Days to review, and adding plain-language help to every scheduling option.
+
+= 0.3.2 =
+
+- Renamed Blog Operator to Blog Writer and aligned its page, Auto mode setup card, modal, panels, and visual hierarchy with the main Operator interface.
+
+= 0.3.1 =
+
+- Added configurable source, competitor, expert, editorial, Anti-AI writing, image, and SEO-finishing stages with an editable style guide and responsive per-article estimate.
+- Upgraded quality-critical blog stages to GPT-5.6 Sol and Terra while retaining GPT-5.4 mini for compact supporting work.
+
+= 0.3.0 =
+
+- Added Blog Operator with On Demand, Expert Auto, and Full Auto workflows.
+- Added gap/cannibalization topic research, competitor research, optional expert questions and free-form input, revisions, scheduling, GPT Image 2 featured images, Yoast metadata, and BlogPosting JSON-LD.
+- Unified the published-content catalog used by Internal Links and blog planning.
+- Added measured per-stage Cloud credit estimates and durable asynchronous blog jobs.
+- Updated the service disclosure and Terms version for autonomous research, generated media, scheduling, and automatic publishing.
+
+= 0.2.12 =
+
+- Standardized the WordPress.org package slug and translation domain as catapult-seo-operator.
+- Added a versioned administrator Terms and Conditions acknowledgment before plugin operations or external service connections are enabled.
+- Added WordPress.org service, privacy, installation, compatibility, and risk disclosures.
+- Added required PHP and WordPress compatibility metadata.
+

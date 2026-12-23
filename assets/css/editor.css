@@ -1,0 +1,112 @@
+.ccseo-editor-panel {
+	--ccseo-brand-blue: #014867;
+	--ccseo-brand-blue-hover: #00364d;
+	--ccseo-brand-blue-soft: #eef6f9;
+	display: grid;
+	gap: 14px;
+}
+
+.ccseo-editor-panel .components-button.is-primary {
+	background: var(--ccseo-brand-blue);
+	border-color: var(--ccseo-brand-blue);
+}
+
+.ccseo-editor-panel .components-button.is-primary:hover,
+.ccseo-editor-panel .components-button.is-primary:focus {
+	background: var(--ccseo-brand-blue-hover);
+	border-color: var(--ccseo-brand-blue-hover);
+}
+
+.ccseo-editor-panel .components-button.is-secondary {
+	box-shadow: inset 0 0 0 1px var(--ccseo-brand-blue);
+	color: var(--ccseo-brand-blue);
+}
+
+.ccseo-editor-panel .components-button.is-secondary:hover,
+.ccseo-editor-panel .components-button.is-secondary:focus {
+	background: var(--ccseo-brand-blue-soft);
+	box-shadow: inset 0 0 0 1px var(--ccseo-brand-blue-hover);
+	color: var(--ccseo-brand-blue-hover);
+}
+
+.ccseo-editor-provider {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.ccseo-editor-section {
+	border-top: 1px solid #dcdcde;
+	padding-top: 12px;
+}
+
+.ccseo-editor-section:first-of-type {
+	border-top: 0;
+	padding-top: 0;
+}
+
+.ccseo-editor-section h3 {
+	font-size: 13px;
+	margin: 0 0 10px;
+}
+
+.ccseo-editor-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 10px;
+}
+
+.ccseo-editor-section > .components-button {
+	margin-bottom: 12px;
+}
+
+.ccseo-title-preview {
+	background: #f6f7f7;
+	border-left: 3px solid var(--ccseo-brand-blue);
+	font-size: 12px;
+	line-height: 1.45;
+	margin: -6px 0 4px;
+	padding: 7px 9px;
+	overflow-wrap: anywhere;
+}
+
+.ccseo-count {
+	color: #646970;
+	font-size: 11px;
+	margin: 0 0 12px;
+	text-align: right;
+}
+
+.ccseo-count.is-over,
+.ccseo-editor-error {
+	color: #d63638;
+	font-weight: 600;
+}
+
+.ccseo-editor-busy {
+	align-items: center;
+	display: flex;
+	font-size: 12px;
+	gap: 5px;
+}
+
+#cc-seo-operator-editor-panel .inside {
+	margin: 0;
+	padding: 12px;
+}
+
+#cc-seo-operator-editor-panel .ccseo-editor-panel {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+#cc-seo-operator-editor-panel .ccseo-editor-provider,
+#cc-seo-operator-editor-panel .components-notice,
+#cc-seo-operator-editor-panel .ccseo-editor-busy {
+	grid-column: 1 / -1;
+}
+
+@media (max-width: 900px) {
+	#cc-seo-operator-editor-panel .ccseo-editor-panel {
+		grid-template-columns: 1fr;
+	}
+}
